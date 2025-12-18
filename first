@@ -1,0 +1,5 @@
+create table apple
+(
+id int
+)
+insert into apple values(4)
